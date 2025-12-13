@@ -6,7 +6,7 @@ After=network-online.target
 [Service]
 Type=oneshot
 # Point this to your python executable and script, I'm using venv enviroument here
-ExecStart=/home/frontdesk/fileagent/pyvenv/bin/python3 %h/home/frontdesk/fileagent/organizer.py
+ExecStart=/home/frontdesk/fileagent/pyvenv/bin/python3 /home/frontdesk/fileagent/organizer.py
 # Make sure the user here has the permission
 User=frontdesk
 # Log output to journal
